@@ -1,0 +1,3 @@
+store,orders_all,orders_delivered,delivered_share_pct,return_rate_pct,aov_inr,freight_inr,fulfil_cost_inr,mean_lag_days,late_share_pct,top_category
+DS-1 (Delhi proxy),1474,1299,88.1,11.62,21406.0,288.0,388.0,7.56,54.8,electronics
+DS-2 (Mumbai proxy),1474,1286,87.2,11.43,19383.0,280.0,380.0,7.59,55.8,electronics
